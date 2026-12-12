@@ -2,6 +2,8 @@
 
 **哈尔滨工业大学论文与报告标准文件库。** 收录学校下发的论文、报告、项目文档的**官方模板原件**，以及从这些原件中逐条抽取的**写作指南与排版规范**。不做技能包、不绑定任何工具，克隆下来即可查规范、取模板。
 
+> **所有 docx / pdf 原件都存放在 [`templates/`](templates/) 目录，`standards/` 里只有 Markdown 规范文字、没有 docx。** 需要填写、打印、提交的文件，请直接到 `templates/` 下按文档类型取对应 `.docx`。
+
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 [![Docs](https://img.shields.io/badge/docs-Markdown-informational.svg)](standards/)
 [![Templates](https://img.shields.io/badge/templates-docx%20%2F%20pdf-success.svg)](templates/)
@@ -10,7 +12,7 @@
 
 ```
 .
-├── standards/                  # 规范摘编：写作指南 + 排版规范
+├── standards/                  # 规范摘编：只有 Markdown 文字，没有 docx
 │   ├── README.md               # 规范索引
 │   ├── 大一年度项目-写作指南.md
 │   ├── 大一年度项目-排版规范.md
@@ -24,27 +26,40 @@
 │   ├── 课程报告-评分点对照.md
 │   ├── 通用-排版规范.md
 │   └── 通用-封面与版式.md
-└── templates/                  # 学校官方原件
+└── templates/                  # ★ docx / pdf 学校官方原件（填写、打印用这份）
     ├── README.md               # 原件清单、来源与版本
-    ├── annual-project/         # 大一年度项目（7 份）
-    ├── dachuang/               # 校级大创（6 份）
-    ├── undergrad-thesis/       # 本科毕业设计（论文）（12 份）
-    └── graduate-thesis/        # 研究生学位论文 / 实践成果（6 份）
+    ├── annual-project/         # 大一年度项目（7 份 docx）
+    ├── dachuang/               # 校级大创（5 份 docx + 1 份 pdf）
+    ├── undergrad-thesis/       # 本科毕业设计（论文）（11 份 docx + 1 份 jpg）
+    └── graduate-thesis/        # 研究生学位论文 / 实践成果（6 份 docx）
 ```
+
+## docx 版本在哪（重要）
+
+**可填写、可打印、可提交的 docx 全部在 [`templates/`](templates/) 目录；`standards/` 不放 docx。**
+
+| 你要找的 docx | 存放目录 | 里面有什么 |
+|---|---|---|
+| 大一年度项目：本部/深圳的立项、中期检查、结题报告 | [`templates/annual-project/`](templates/annual-project/) | 6 份空白模板 + 1 份管理规范 docx |
+| 大创：创新训练/创业训练/创业实践申请书、进展报告、验收书 | [`templates/dachuang/`](templates/dachuang/) | 5 份空白模板 docx + 管理办法 pdf |
+| 本科毕设：开题、中期、过程管理记录表、封面、原创性声明、写作指南与范例 | [`templates/undergrad-thesis/`](templates/undergrad-thesis/) | 11 份 docx + 1 份封面样例 jpg |
+| 研究生：学位论文/实践成果写作指南与书写范例 | [`templates/graduate-thesis/`](templates/graduate-thesis/) | 6 份 docx |
+
+逐份文件名、官方来源与版本日期见 [`templates/README.md`](templates/README.md)。取用时**先复制到自己的工作目录再填**，不要直接修改仓库里的原件。
 
 ## 收录范围
 
-| 文档类型 | 覆盖环节 | 官方原件 | 规范 |
+| 文档类型 | 覆盖环节 | docx / pdf 原件 | 规范 |
 |---|---|---|---|
-| **大一年度项目** | 立项、中期检查、结题；本部与深圳校区 | 7 份 | [写作](standards/大一年度项目-写作指南.md) / [排版](standards/大一年度项目-排版规范.md) |
-| **校级大创** | 创新训练 / 创业训练 / 创业实践申请书、延期进展报告、结题验收书 | 6 份 | [写作](standards/大创-写作指南.md) / [排版](standards/大创-排版规范.md) |
-| **本科毕业设计（论文）** | 开题、中期检查、结题论文；理工类与人文社科类 | 12 份 | [写作](standards/本科毕设-写作指南.md) / [排版](standards/本科毕设-排版规范.md) |
-| **研究生学位论文 / 实践成果** | 硕士、博士；学术学位、专业学位；理工类与人文社科类 | 6 份 | [写作](standards/研究生学位论文-写作指南.md) / [排版](standards/研究生学位论文-排版规范.md) |
-| **课程报告** | 实验报告、调研报告、文献综述、课程设计、读书报告、小论文 | 无统一原件 | [六类结构](standards/课程报告-六类结构.md) / [评分点对照](standards/课程报告-评分点对照.md) / [通用排版](standards/通用-排版规范.md) |
+| **大一年度项目** | 立项、中期检查、结题；本部与深圳校区 | [`templates/annual-project/`](templates/annual-project/)（7 份） | [写作](standards/大一年度项目-写作指南.md) / [排版](standards/大一年度项目-排版规范.md) |
+| **校级大创** | 创新训练 / 创业训练 / 创业实践申请书、延期进展报告、结题验收书 | [`templates/dachuang/`](templates/dachuang/)（6 份） | [写作](standards/大创-写作指南.md) / [排版](standards/大创-排版规范.md) |
+| **本科毕业设计（论文）** | 开题、中期检查、结题论文；理工类与人文社科类 | [`templates/undergrad-thesis/`](templates/undergrad-thesis/)（12 份） | [写作](standards/本科毕设-写作指南.md) / [排版](standards/本科毕设-排版规范.md) |
+| **研究生学位论文 / 实践成果** | 硕士、博士；学术学位、专业学位；理工类与人文社科类 | [`templates/graduate-thesis/`](templates/graduate-thesis/)（6 份） | [写作](standards/研究生学位论文-写作指南.md) / [排版](standards/研究生学位论文-排版规范.md) |
+| **课程报告** | 实验报告、调研报告、文献综述、课程设计、读书报告、小论文 | 无统一 docx 原件 | [六类结构](standards/课程报告-六类结构.md) / [评分点对照](standards/课程报告-评分点对照.md) / [通用排版](standards/通用-排版规范.md) |
 
 ## 怎么用
 
-1. **先找官方原件。** 打开 [`templates/`](templates/)，找到对应文档的空白模板或书写范例，复制一份再填。不要直接改原件。
+1. **先取 docx 原件。** 打开 [`templates/`](templates/)，按文档类型进入对应子目录（`annual-project/`、`dachuang/`、`undergrad-thesis/`、`graduate-thesis/`），复制空白模板或书写范例到自己的工作目录再填。**不要直接改仓库里的原件。**
 2. **再查对应规范。** 写作要求看 `standards/*-写作指南.md`，格式要求看 `standards/*-排版规范.md`；两类文档的分工见 [规范索引](standards/README.md)。
 3. **模板优先。** 学院/教务处当年发的模板 > 本仓库的专项规范 > [通用规范](standards/通用-排版规范.md) > 通行学术惯例。模板已经写死的格式，不要再套通用规范。
 4. **同一活动先分清分支。** 大一年度项目先分校区与阶段，大创先分赛道与阶段，本科毕设先分阶段与学科门类，研究生论文先分硕/博、学术/专业、理工/人文。分支选错，模板、字数、封面字段、层次编号全错。
